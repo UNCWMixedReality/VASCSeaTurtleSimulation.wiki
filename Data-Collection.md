@@ -10,7 +10,6 @@ These files store data on the activities within the scene that the user complete
 ### Decisions
 This CSV file is for determining what decisions the user made per module. * A good example is the classroom where they choose the correct turtle and tracks*. There are 5 attributes within this file that include ID, TimeStamp, DecisionValue, CorrectValue, TaskID. ID is a value that is incremented per decision per user. Timestamp which is the time that the user made a decision in the form of year, month, day, hour, minute, second, millisecond (military), and timezone. DecisionValue is the choice that the student made. Correct value is the actual correct choice. Task ID is the name of the challenge or activity the user is attempting. 
 
-
 ### Interactions
 This CSV File is used for storing what objects that the user interacted with per module. There are 4 attributes what are collected such as ID, Timestamp, WasPickedUP and Name. D is a value that is incremented per interaction per user. Timestamp which is the time that the user made a interaction with an object in the form of year, month, day, hour, minute, second, millisecond (military), and timezone. WasPickedUp is a boolean value giving a True return. Lastly Name is the name of the object that was interacted with by the user.
 
