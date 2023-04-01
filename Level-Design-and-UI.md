@@ -54,10 +54,16 @@ The VascSeaTurtleSimulation project features an intuitive and user-friendly acti
 
 # Tutorial
 ![Screenshot 2023-04-01 132417](https://user-images.githubusercontent.com/104607298/229316025-b657bbe5-6580-455d-a745-f243526c22e2.png)
+<br><br>
+The scene serves as an engaging and interactive tutorial for users to acquaint themselves with the buttons that will feature prominently in the entire simulation. The user is expertly guided through this learning process via an intuitive hand canvas, which introduces them to the buttons located on the gamepad that light up upon selection. Upon mastery, the user can teleport to the table where they can experiment with various items, including a shovel, calipers, tape measurer, and a volleyball, enhancing their learning experience. The activity is designed to be user-friendly, encouraging the user to progress at their own pace, and ensuring their comfort and confidence before proceeding to the next phase of the simulation.   
+<br><br>
 
 # Class room
 ### Caliper and Tape Measure
 ![Screenshot 2023-04-01 132614](https://user-images.githubusercontent.com/104607298/229316036-1090d71f-eb8b-4a15-9dad-240eaae8da00.png)
+<br><br>
+The Classroom activity is a valuable and practical tool that draws inspiration from real-world classroom settings, empowering students to put theory into practice. Upon arrival, students are presented with an exciting challenge, testing their ability to use calipers and tape measures in a precise and accurate manner. This engaging activity stimulates critical thinking, encourages problem-solving skills, and fosters an environment of active learning. Through the classroom activity, students can gain invaluable experience, honing their skills and preparing them for the challenges of the future.
+<br><br>
 
 ### Turtle measure
 ![Screenshot 2023-04-01 132833](https://user-images.githubusercontent.com/104607298/229316040-6db12e71-bc08-40a6-83be-0c0f8cd0436f.png)
