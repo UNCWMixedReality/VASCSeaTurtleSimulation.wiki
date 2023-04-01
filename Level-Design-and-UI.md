@@ -67,33 +67,48 @@ The Classroom activity is a valuable and practical tool that draws inspiration f
 
 ### Turtle measure
 ![Screenshot 2023-04-01 132833](https://user-images.githubusercontent.com/104607298/229316040-6db12e71-bc08-40a6-83be-0c0f8cd0436f.png)
-todo
+<br><br>
+Upon successfully demonstrating their proficiency in using the tools during the assessment, the students are presented with a challenge to measure a sea turtle using the Calipers to measure the fins and the Tape measure to measure the length and width of the turtle shell. This activity serves as a practical application of the previously acquired knowledge and skills, allowing the students to put their newly acquired abilities into practice. Upon completion of this activity, the student may proceed to the next section of the game.
+<br><br>
 ### Turtle Identification
 ![Screenshot 2023-04-01 132952](https://user-images.githubusercontent.com/104607298/229316042-9372bd56-38f7-4379-898d-627c322bbd67.png)
-todo
+<br><br>
+In this engaging activity, students have the opportunity to put their newly acquired knowledge to the test by identifying different sea turtle species. Through a fun and interactive interface, students are presented with three turtles and must select the correct identification from the choices displayed on the canvas behind the turtle. This activity not only tests the students' comprehension of the material but also provides an opportunity for them to practice their identification skills. With the ability to retry the activity until the correct answer is achieved, students are able to learn at their own pace while still being challenged.
+<br><br>
 ### Turtle Track Identification
 ![Screenshot 2023-04-01 133120](https://user-images.githubusercontent.com/104607298/229316044-b93961c0-5751-4b03-8159-54e409d83eba.png)
-todo
-
+<br><br>
+In this engaging activity, students have the opportunity to apply their newly acquired knowledge and skills by identifying the unique tracks left by different sea turtle species in the sand. If the student makes a mistake, they are encouraged to keep trying until they successfully identify the correct track. We are constantly seeking to improve this activity by making the tracks more recognizable and distinguishable, ensuring that students receive the best possible learning experience.
+<br><br>
 # Egg Sorting
 ### Teleport to waypoint
 ![Screenshot 2023-04-01 133321](https://user-images.githubusercontent.com/104607298/229316159-175502f6-40dd-4306-8340-0d3288e000ce.png)
-todo
+<br><br>
+
+<br><br>
 ### Gloves and Nest Excavation
 ![Screenshot 2023-04-01 133629](https://user-images.githubusercontent.com/104607298/229316186-73bc5eee-8270-4bb8-958a-1b35575af9aa.png)
-todo
+<br><br>
+
+<br><br>
 ### Sorting the Eggs
 ![Screenshot 2023-04-01 133547](https://user-images.githubusercontent.com/104607298/229316208-efc888a3-849b-448f-88cf-78b8c2c499bb.png)
+<br><br>
 
+<br><br>
 # Egg Relocation
 
 ### Teleport to waypoint
  
 ![Screenshot 2023-04-01 133841](https://user-images.githubusercontent.com/104607298/229316235-cd449278-9cca-4d8d-a2d2-50fa28e426d0.png)
-todo
+<br><br>
+
+<br><br>
 ### Relocate Eggs
 ![Screenshot 2023-04-01 134018](https://user-images.githubusercontent.com/104607298/229316245-66b0f45a-2de8-4033-b723-7d91c89d7038.png)
-todo
+<br><br>
+
+<br><br>
 
 
 egg relocation stuff
