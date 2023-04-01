@@ -30,3 +30,10 @@ Before the demo, the UNCW students administered a pre-assessment to gather infor
 After the demo, the students were given a post-assessment to gather feedback on their experience with the simulation. The feedback included questions on the clarity of instructions, the level of enjoyment, and the ability to complete the activities within the allotted 15-minute time frame. This feedback was used by the UNCW students to continue working on improvements for a better user experience.
 
 The demo at DC Virgo Preparatory Academy is an excellent example of how the VASC Sea Turtle Simulation project is committed to providing an engaging and effective learning experience for under-served elementary school students. The collaboration between UNCW students and the Academy is a testament to the importance of partnerships between educational institutions and the community, working together towards the common goal of enhancing STEM education for students.
+
+# STEM-ILM Event
+(temp picture)
+![Document](https://user-images.githubusercontent.com/104607298/229323253-831373af-0bda-4f4f-9a86-d05dc73f1fd1.png)
+
+
+On March 30th, 2023, select students who have contributed to the development of the VASC Sea Turtle Simulation project were afforded the opportunity to showcase the project at the prestigious Wilmington STEM event hosted at the esteemed Cape Fear Museum. This event was a unique opportunity for attendees to gain valuable insight into the project's overarching goals and objectives, and to immerse themselves in the educational world of virtual reality. Patrons were able to interact with the project firsthand, exploring its many engaging features and learning more about the importance of conservation efforts in protecting sea turtles and their habitat. The event proved to be a major success, garnering interest from both patrons, educators, and business employees alike, and providing valuable feedback for the ongoing development of this important educational tool.
