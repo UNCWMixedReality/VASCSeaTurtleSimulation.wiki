@@ -1,0 +1,73 @@
+# VASC Level Design Introduction
+In this section we are going to talk about the level design as well as a brief high level overview of the important levels and activities within this project.
+
+The main menu is a critical component of the game's level design, serving as the primary gateway to the different sections of the game. Through its user-friendly interface, students can easily access the tutorial, classroom, egg sorting, and egg relocation activities. The design of the main menu is specifically intended to make navigation easy for students, with clear and concise icons representing each section of the game.
+
+The tutorial section of the game is meticulously designed to provide students with an in-depth understanding of the game mechanics and controls. Through interactive exercises, students can become familiar with the various controls and functions used in the game, such as teleporting, selecting, and gripping objects. The tutorial section is an integral component of the game's level design, as it sets the foundation for an immersive and engaging learning experience.
+
+The classroom section of the game is a dynamic and engaging environment that enables students to learn about important tools used in the study of sea turtles. The level design of the classroom is designed to be immersive and interactive, allowing students to use calipers and tape measures to measure the dimensions of a sea turtle's shell, fins, and tracks. This section of the game is a testament to the level of detail and care put into the overall design of the project.
+
+The egg sorting and relocation activities are critical components of the VASC Sea Turtle Simulation project's level design. These activities provide an opportunity for students to learn about real-world conservation efforts and gain a deeper understanding of the importance of preserving the environment. The level design of these sections is carefully crafted to provide an immersive and informative experience that engages students in the conservation effort.
+
+In conclusion, the VASC Sea Turtle Simulation project's level design is a testament to the dedication and commitment of the developers to creating an engaging and immersive learning experience for elementary school students. As time progresses, more levels and features will be added and tested as this project continues.
+
+# Main Menu
+
+The main menu of the VASC Sea Turtle Simulation project is a continuously evolving component of the project. This aspect of the project is critical to ensuring that students have a smooth and seamless experience navigating through the various sections of the game. Through rigorous testing and development, the main menu has been refined to provide the optimal experience for students, allowing them to easily create a profile/log into a profile, navigate to the tutorial, classroom, egg sorting, and egg relocation activities.
+
+Despite the many advantages of the current main menu, there are also some disadvantages that have been observed from previous demonstrations. These include issues related to accessibility, clarity, and ease of use. Looking to the future, there are many exciting features that are being considered for the main menu. These include the addition of a map, new sections, achievements and levels. The development team is committed to continually improving the main menu and ensuring that it remains a central and engaging component of the VASC Sea Turtle Simulation project.
+
+### Welcome Screen
+![Screenshot 2023-04-01 131713](https://user-images.githubusercontent.com/104607298/229314612-0a314159-8a91-49a6-9694-76cec3999264.png)
+<br><br>
+Here you will find the first page that the user will see. On the left hand side a user can create a new profile or on the right hand side the user can login to a previously created account.
+<br><br>
+
+### Avatar
+![Screenshot 2023-04-01 131736](https://user-images.githubusercontent.com/104607298/229314614-82c4f751-40fe-4350-9c39-7bec2a2cd7d0.png)
+<br><br>
+When creating a new profile within the VASC Sea Turtle Simulation project, users are presented with a delightful selection of avatars to choose from. These charming avatars include popular sea creatures such as octopuses, seahorses, dolphins, stingrays, and many more. With such a vast array of options available, users can select the perfect avatar to represent them in the game.
+<br><br>
+
+### Username
+![Screenshot 2023-04-01 131826](https://user-images.githubusercontent.com/104607298/229314616-69c1fccf-99fe-42ae-b0f0-2d2149dcd071.png)
+<br><br>
+After selecting their charming avatar, users of the VASC Sea Turtle Simulation project are presented with a unique opportunity to create a custom username. The username is created by selecting one adjective from a list of 20 on the left and pairing it with a noun from a list of 20 on the right. This allows users to create a truly one-of-a-kind username that represents their individuality.
+
+While this feature is exciting for users, we faced a challenge with duplicate usernames when students were eager to play and quickly clicked through the selection process. To address this challenge, we implemented a solution that randomized the lists, reducing the likelihood of duplicate usernames. Our commitment to improving the user experience is reflected in this solution and our ongoing efforts to refine the VASC Sea Turtle Simulation project
+
+Once the username has been selected the user will be asked to confirm their name.
+<br><br>
+
+### Login page
+![Screenshot 2023-04-01 132510](https://user-images.githubusercontent.com/104607298/229314628-b01391ff-b742-44bf-a531-1abc1170043e.png)
+<br><br>
+For users who have already created a profile, logging back in is made easy with the option to select their existing username. Alternatively, we explored an alternative solution that involved obtaining a list of students in advance, allowing students to select their own name and class from a convenient grid-style list exactly like this image. This approach has not been implemented within the project but is within the project itself to be implemented if needed.
+<br><br>
+
+
+### Activity Selection
+![Screenshot 2023-04-01 131857](https://user-images.githubusercontent.com/104607298/229314619-5c121b12-bc5e-43e5-914c-a3ec00f0c8a1.png)
+<br><br>
+The VascSeaTurtleSimulation project features an intuitive and user-friendly activity selection UI that allows users to easily access key sections of the game, including the tutorial, classroom, egg sorting, and egg relocation activities. As the project continues to evolve, more levels will be added, and the Interaction Map within the game's files will be utilized to provide an even more seamless and engaging experience for users. At present, the UI displays information on the Fort Fisher level, which is currently in the near final stages of development.
+<br><br>
+
+# Tutorial
+![Screenshot 2023-04-01 132417](https://user-images.githubusercontent.com/104607298/229316025-b657bbe5-6580-455d-a745-f243526c22e2.png)
+
+# Class room
+![Screenshot 2023-04-01 132614](https://user-images.githubusercontent.com/104607298/229316036-1090d71f-eb8b-4a15-9dad-240eaae8da00.png)
+![Screenshot 2023-04-01 132833](https://user-images.githubusercontent.com/104607298/229316040-6db12e71-bc08-40a6-83be-0c0f8cd0436f.png)
+![Screenshot 2023-04-01 132952](https://user-images.githubusercontent.com/104607298/229316042-9372bd56-38f7-4379-898d-627c322bbd67.png)
+![Screenshot 2023-04-01 133120](https://user-images.githubusercontent.com/104607298/229316044-b93961c0-5751-4b03-8159-54e409d83eba.png)
+
+
+class room stuff
+
+# Egg Sorting
+
+egg sort stuff
+
+# Egg Relocation
+
+egg relocation stuff
