@@ -1,1 +1,1 @@
-Information on work to be implemented in the future.
+Information on work to be implemented in the future such as interaction map, ideas, progression locking (preventing a student from going to the very end), and more.
