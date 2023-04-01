@@ -1,5 +1,26 @@
-information on oculus casting
+# Casting with Oculus Software
+To cast your Oculus VR experience to another device, such as a phone or a TV, follow these steps:
 
-information on Seth's casting
+1. Make sure your Oculus VR headset and the device you want to cast to are on the same Wi-Fi network.
 
-information on Austin's Casting
+2. Open the Oculus app on your phone and make sure it's connected to your VR headset.
+
+3. Tap on the "Cast" icon in the top right corner of the app.
+
+4. Select the device you want to cast to from the list of available devices.
+
+5. Put on your Oculus VR headset and start your VR experience.
+
+6. Press the Oculus button on your controller to bring up the Oculus menu.
+
+7. Select the "Camera" tab and then select "Cast".
+
+8. Follow the on-screen instructions to start casting your VR experience to the selected device.
+
+# Seth's Heads up Casting
+Seth Angell an alumni created an innovative application that facilitates the seamless viewing of an Oculus headset from a computer screen. This application enables educators to monitor and evaluate students' progress in real-time. Should a student encounter a challenging task, they can promptly request assistance. The teacher can, in turn, provide prompt and relevant guidance by typing a message, which is relayed to the student's headset via a Unity text field. This intuitive and elegant design significantly enhances the teaching and learning experience. This application at the moment only allows for one headset.
+
+You can find this repository [Here](https://github.com/SethAngell/SessionMonitoringCapstone) 
+
+# Austin's Multi Oculus Headset Casting 
+Work in progress.
