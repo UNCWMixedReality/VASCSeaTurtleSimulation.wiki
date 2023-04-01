@@ -3,9 +3,9 @@ To cast your Oculus VR experience to another device, such as a phone or a TV, fo
 
 1. Make sure your Oculus VR headset and the device you want to cast to are on the same Wi-Fi network.
 
-2. Open the Oculus app on your phone and make sure it's connected to your VR headset.
+2. Open the Oculus app on your phone or [website](https://www.oculus.com/casting/) and make sure it's connected to your VR headset.
 
-3. Tap on the "Cast" icon in the top right corner of the app.
+3. For mobile Tap on the "Cast" icon in the top right corner of the app.
 
 4. Select the device you want to cast to from the list of available devices.
 
