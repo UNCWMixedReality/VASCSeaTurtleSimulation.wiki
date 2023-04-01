@@ -1,8 +1,11 @@
-#The VASC Sea Turtle Simulation 
+# The VASC Sea Turtle Simulation 
+<center>
 
-The VascSeaTurtleSimulation project is a virtual reality (VR) game that was developed with the aim of educating elementary school students about sea turtles, their habitat, and the importance of conservation efforts. The project was created using Unity, a cross-platform game engine and development tool that allowed developers to create a fun and interactive learning experience for students.
+![STEM750](https://user-images.githubusercontent.com/104607298/229310193-7d4d49c5-49a8-4771-a6d7-0b7708d9e1c7.jpg)
 
-The project was designed with the understanding that interactive learning experiences are more effective in engaging students and improving their knowledge retention. Therefore, the VascSeaTurtleSimulation project provides students with a hands-on and immersive learning experience that allows them to learn about sea turtles, their habitat, and conservation efforts in a fun and engaging way
-Present
+</center>
 
-Future
+The VASC Sea Turtle Simulation project is a National Science Foundation-funded initiative developed at the University of North Carolina at Wilmington, aimed at supporting STEM education for under-served elementary school students. Through VASC, students acquire core and interdisciplinary skill-sets and strategies aligned to standards, practice relevant skill-sets and strategies to a level of proficiency, and engage in collaborative, interdisciplinary, problem-based activities known as Virtual Grand Challenges that simulate authentic tasks associated with related STEM occupations. Leveraging the benefits of interactive learning experiences, the project employs the Unity cross-platform game engine and development tool to create an immersive, engaging virtual reality (VR) game. The VASC Sea Turtle Simulation project provides students with a unique, hands-on learning experience to foster engagement and knowledge retention, as they explore the world of sea turtles, their habitat, and conservation efforts.
+
+
+
