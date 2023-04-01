@@ -84,17 +84,17 @@ In this engaging activity, students have the opportunity to apply their newly ac
 ### Teleport to waypoint
 ![Screenshot 2023-04-01 133321](https://user-images.githubusercontent.com/104607298/229316159-175502f6-40dd-4306-8340-0d3288e000ce.png)
 <br><br>
-
+To initiate this thrilling activity, the user is transported to a beautiful beach environment marked with a blue waypoint. As the user begins their journey, a timer will start counting down from 5 minutes to keep the students on track and ensure they complete the activity within a reasonable time frame. This feature was implemented due to the captivating scenery of the beach environment, which may cause some students to get sidetracked. However, this implementation can be modified at any point in the future to suit the needs of the project.
 <br><br>
 ### Gloves and Nest Excavation
 ![Screenshot 2023-04-01 133629](https://user-images.githubusercontent.com/104607298/229316186-73bc5eee-8270-4bb8-958a-1b35575af9aa.png)
 <br><br>
-
+In this activity, students are instructed to wear gloves before carefully excavating the turtle nest to locate the turtle eggs. The gloves not only provide a realistic experience but also ensure that the eggs are handled with care. Students can then go down to the floor and use their controllers to delicately dig up the eggs, adding to the immersive experience.
 <br><br>
 ### Sorting the Eggs
 ![Screenshot 2023-04-01 133547](https://user-images.githubusercontent.com/104607298/229316208-efc888a3-849b-448f-88cf-78b8c2c499bb.png)
 <br><br>
-
+In this activity, students put their newly acquired skills to the test by sorting the sea turtle eggs they have discovered. They carefully sift through the sand to uncover the eggs and then use their skills to delicately sort them into the green bucket for preserved eggs and the red bucket for damaged ones. The students must handle the eggs with care and precision to ensure their safety and preservation. This activity provides an engaging and immersive experience for students, allowing them to learn about the importance of protecting sea turtle eggs in a fun and interactive way.
 <br><br>
 # Egg Relocation
 
@@ -102,13 +102,11 @@ In this engaging activity, students have the opportunity to apply their newly ac
  
 ![Screenshot 2023-04-01 133841](https://user-images.githubusercontent.com/104607298/229316235-cd449278-9cca-4d8d-a2d2-50fa28e426d0.png)
 <br><br>
-
+In this engaging activity, students are transported to a beautiful virtual beach where they must navigate to a specific waypoint to begin their task like the activity before. As the user begins their journey, a timer will start counting down from 5 minutes to keep the students on track and ensure they complete the activity within a reasonable time frame. This feature was implemented due to the captivating scenery of the beach environment, which may cause some students to get sidetracked. However, this implementation can be modified at any point in the future to suit the needs of the project.
 <br><br>
 ### Relocate Eggs
 ![Screenshot 2023-04-01 134018](https://user-images.githubusercontent.com/104607298/229316245-66b0f45a-2de8-4033-b723-7d91c89d7038.png)
 <br><br>
-
+During this activity, students must carefully relocate the preserved eggs from the green bucket in the previous activity to their new nest. To complete this task, they must use the shovel to cover the eggs with sand and place a protective cage and sign to warn others to be cautious around the nest. This process requires attention to detail and care to ensure that the eggs are placed securely in their new location.
 <br><br>
 
-
-egg relocation stuff
