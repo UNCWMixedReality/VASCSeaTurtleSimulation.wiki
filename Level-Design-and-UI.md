@@ -67,21 +67,21 @@ The Classroom activity is a valuable and practical tool that draws inspiration f
 
 ### Turtle measure
 ![Screenshot 2023-04-01 132833](https://user-images.githubusercontent.com/104607298/229316040-6db12e71-bc08-40a6-83be-0c0f8cd0436f.png)
-
+todo
 ### Turtle Identification
 ![Screenshot 2023-04-01 132952](https://user-images.githubusercontent.com/104607298/229316042-9372bd56-38f7-4379-898d-627c322bbd67.png)
-
+todo
 ### Turtle Track Identification
 ![Screenshot 2023-04-01 133120](https://user-images.githubusercontent.com/104607298/229316044-b93961c0-5751-4b03-8159-54e409d83eba.png)
-
+todo
 
 # Egg Sorting
 ### Teleport to waypoint
 ![Screenshot 2023-04-01 133321](https://user-images.githubusercontent.com/104607298/229316159-175502f6-40dd-4306-8340-0d3288e000ce.png)
-
+todo
 ### Gloves and Nest Excavation
 ![Screenshot 2023-04-01 133629](https://user-images.githubusercontent.com/104607298/229316186-73bc5eee-8270-4bb8-958a-1b35575af9aa.png)
-
+todo
 ### Sorting the Eggs
 ![Screenshot 2023-04-01 133547](https://user-images.githubusercontent.com/104607298/229316208-efc888a3-849b-448f-88cf-78b8c2c499bb.png)
 
@@ -90,10 +90,10 @@ The Classroom activity is a valuable and practical tool that draws inspiration f
 ### Teleport to waypoint
  
 ![Screenshot 2023-04-01 133841](https://user-images.githubusercontent.com/104607298/229316235-cd449278-9cca-4d8d-a2d2-50fa28e426d0.png)
-
+todo
 ### Relocate Eggs
 ![Screenshot 2023-04-01 134018](https://user-images.githubusercontent.com/104607298/229316245-66b0f45a-2de8-4033-b723-7d91c89d7038.png)
-
+todo
 
 
 egg relocation stuff
