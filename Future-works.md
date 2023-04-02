@@ -20,5 +20,9 @@ The Interactive Map is an exciting concept being considered for future developme
 The addition of a park ranger as a virtual guide is currently being considered as a potential enhancement to the VASC Sea Turtle Simulation project. This guide would provide students with helpful tips, hints, and insights to assist them throughout the game, adding a personalized touch to their learning experience. The park ranger would serve as a virtual mentor, offering guidance to students as they progress through the different sections of the game, and potentially even providing personalized feedback and encouragement based on their performance. This feature would further enhance the interactivity and engagement of the game, making it more fun and informative for students to explore and learn about sea turtles and their habitat.
 <br><br>
 
+# Badges & Achievements
+![Screenshot 2023-04-02 171850](https://user-images.githubusercontent.com/104607298/229379560-67719993-545b-44ed-bc8b-005e257437f5.png)
 
-Information on work to be implemented in the future such as interaction map, ideas, progression locking (preventing a student from going to the very end), and more.
+In the future, we plan to implement a system that allows students to retain their badges and achievements earned within the VASC Sea Turtle Simulation project. This system will provide a record of their progress and accomplishments, allowing students to track their own learning journey and feel a sense of pride in their achievements. Additionally, this system will allow teachers and parents to monitor the progress of their students and provide additional support where needed.
+
+One idea for this system is to create a virtual "trophy case" for each student, where they can see all of the badges and achievements they have earned throughout the project. This trophy case can be accessed from within the game, as well as from a separate website or portal where students and teachers can view and track progress. The system could also include a leaderboard, where students can compete with their peers and strive to earn the most badges and achievements.
