@@ -1,4 +1,6 @@
 # Casting with Oculus Software
+![oculus-quest-2-comparison-card](https://user-images.githubusercontent.com/104607298/229381812-569d0d67-3d80-48e8-a0c6-617c6d052faf.jpg)
+
 To cast your Oculus VR experience to another device, such as a phone or a TV, follow these steps:
 
 1. Make sure your Oculus VR headset and the device you want to cast to are on the same Wi-Fi network.
