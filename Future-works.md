@@ -22,5 +22,8 @@ The addition of a park ranger as a virtual guide is currently being considered a
 
 # Badges & Achievements
 ![Screenshot 2023-04-02 171850](https://user-images.githubusercontent.com/104607298/229379560-67719993-545b-44ed-bc8b-005e257437f5.png)
+![Screenshot 2023-04-02 175302](https://user-images.githubusercontent.com/104607298/229380950-0afc5b0c-f554-4264-9813-8965e315e4b3.png)
+![Screenshot 2023-04-02 175337](https://user-images.githubusercontent.com/104607298/229380959-875f4ba0-39aa-4308-8af8-3aaab955979b.png)
+
 
 In the future, we plan to implement a system that allows students to retain their badges and achievements earned within the VASC Sea Turtle Simulation project. This system will provide a record of their progress and accomplishments, allowing students to track their own learning journey and feel a sense of pride in their achievements. Additionally, this system will allow teachers and parents to monitor the progress of their students and provide additional support where needed. One idea for this system is to create a virtual "trophy case" for each student, where they can see all of the badges and achievements they have earned throughout the project. 
