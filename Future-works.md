@@ -14,7 +14,8 @@ The Interactive Map is an exciting concept being considered for future developme
 
 # Park Ranger
 
-![junior_ranger](https://user-images.githubusercontent.com/104607298/229364964-42e16996-b601-40c3-b52f-0eec03947a0b.png)  ![Screenshot 2023-04-02 122717](https://user-images.githubusercontent.com/104607298/229365932-656b8458-efb2-4edb-904b-436dcb37f1f6.png)
+![junior_ranger](https://user-images.githubusercontent.com/104607298/229364964-42e16996-b601-40c3-b52f-0eec03947a0b.png)  ![Screenshot 2023-04-02 122717](https://user-images.githubusercontent.com/104607298/229365932-656b8458-efb2-4edb-904b-436dcb37f1f6.png)  ![Screenshot 2023-04-02 122936](https://user-images.githubusercontent.com/104607298/229366039-f0b2a52b-0c39-4e9e-ad83-87aa467a9609.png)
+
 <br><br>
 The addition of a park ranger as a virtual guide is currently being considered as a potential enhancement to the VASC Sea Turtle Simulation project. This guide would provide students with helpful tips, hints, and insights to assist them throughout the game, adding a personalized touch to their learning experience. The park ranger would serve as a virtual mentor, offering guidance to students as they progress through the different sections of the game, and potentially even providing personalized feedback and encouragement based on their performance. This feature would further enhance the interactivity and engagement of the game, making it more fun and informative for students to explore and learn about sea turtles and their habitat.
 <br><br>
