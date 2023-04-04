@@ -27,7 +27,8 @@ Seth Angell an alumni created an innovative application that facilitates the sea
 You can find this repository [Here](https://github.com/SethAngell/SessionMonitoringCapstone) 
 
 # Austin's Multi Oculus Headset Casting 
-Work in progress.
+Work in progress finish December 2023.
+<br><br>
 ![Screenshot 2023-04-04 180033](https://user-images.githubusercontent.com/104607298/229932921-95967a55-ae42-458a-b552-4e4a5c1507c1.png)
 
 ![Screenshot 2023-04-04 180124](https://user-images.githubusercontent.com/104607298/229932927-9f341225-5a97-4c12-8c5f-28cd257f2065.png)
