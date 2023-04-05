@@ -19,7 +19,7 @@ To cast your Oculus VR experience to another device, such as a phone or a TV, fo
 
 8. Follow the on-screen instructions to start casting your VR experience to the selected device.
 
-# Seth's Heads up Casting
+# Seth's Session Monitoring Casting
 ![StreamView](https://user-images.githubusercontent.com/104607298/229323160-9a869837-f255-4d0a-a7b4-7125e47c3b94.png)
 
 Seth Angell an alumni created an innovative application that facilitates the seamless viewing of an Oculus headset from a computer screen. This application enables educators to monitor and evaluate students' progress in real-time. Should a student encounter a challenging task, they can promptly request assistance. The teacher can, in turn, provide prompt and relevant guidance by typing a message, which is relayed to the student's headset via a Unity text field. This intuitive and elegant design significantly enhances the teaching and learning experience. This application at the moment only allows for one headset.
