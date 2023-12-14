@@ -26,7 +26,7 @@ Seth Angell an alumni created an innovative application that facilitates the sea
 
 You can find this repository [Here](https://github.com/SethAngell/SessionMonitoringCapstone) 
 
-# Austin's Multi Oculus Headset Casting 
+# Austin's VR Multicasting GUI Software
 
 Austin Whittaker an alumni created a innovative GUI application that allows a user to collect all virtual reality headsets within the same local network and display them within the application. This application enables an alternative so that educators can monitor and evaluate students' progress in real-time when using the virtual reality headsets. 
 
