@@ -27,15 +27,13 @@ Seth Angell an alumni created an innovative application that facilitates the sea
 You can find this repository [Here](https://github.com/SethAngell/SessionMonitoringCapstone) 
 
 # Austin's Multi Oculus Headset Casting 
-Work in progress finish December 2023.
-<br><br>
-![Screenshot 2023-04-04 180033](https://user-images.githubusercontent.com/104607298/229932921-95967a55-ae42-458a-b552-4e4a5c1507c1.png)
 
-![Screenshot 2023-04-07 115516](https://user-images.githubusercontent.com/104607298/230745715-3116f5d1-429d-44ae-bb72-52f37e59e3fc.png)
+Austin Whittaker an alumni created a innovative GUI application that allows a user to collect all virtual reality headsets within the same local network and display them within the application. This application enables an alternative so that educators can monitor and evaluate students' progress in real-time when using the virtual reality headsets. 
 
-![Screenshot 2023-04-07 115517](https://user-images.githubusercontent.com/104607298/230745730-31f71762-35aa-4188-a8c3-ea161da08ac1.png)
+You can find this repository [Here](https://github.com/AustinWhittaker/VRMulticasting)
 
-![Screenshot 2023-04-07 172110](https://user-images.githubusercontent.com/104607298/230745745-1a6166f8-c165-45f5-9daf-80a06ee64220.png)
+![WelcomeScreen](https://github.com/UNCWMixedReality/VASCSeaTurtleSimulation/assets/104607298/0d927a6a-d4d0-4c88-94c0-f17f9233ec00)
 
-![Screenshot 2023-04-07 172126](https://user-images.githubusercontent.com/104607298/230745749-0e94a7a0-48dc-4dec-baef-a0d0ba0592c9.png)
+![SecondaryWindowDisplay](https://github.com/UNCWMixedReality/VASCSeaTurtleSimulation/assets/104607298/f91b7041-9fea-4196-ae46-4cc97ef2f3aa)
 
+![Resize](https://github.com/UNCWMixedReality/VASCSeaTurtleSimulation/assets/104607298/7d689a26-77c4-418d-a277-0dfab36a905e)
